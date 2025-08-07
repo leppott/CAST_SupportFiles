@@ -1,0 +1,36 @@
+---
+title: "README-CAST_SupportFiles"
+output: github_document
+---
+
+<!-- README.md is generated from README.Rmd. Please edit that file -->
+
+```{r, echo = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>",
+  fig.path = "README-"
+)
+```
+
+```{r, echo = FALSE}
+cat(paste0("Last Update: ",Sys.time()))
+```
+
+# CAST_SupportFiles
+Support files for CAST_Shiny application
+
+
+# Installation
+None. 
+
+# Purpose
+The files are meant to be used with the CASTool Shiny app.
+
+# Issues
+https://github.com/leppott/CAST_SupportFiles/issues
+
+# Documentation
+None at this time.  Shiny app only.
+
+
